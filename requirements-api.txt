@@ -1,8 +1,8 @@
 # Serving dependencies for vg/api.py (FastAPI). Streamlit and pytest are not needed to serve.
 # Install CPU PyTorch first, then this file, e.g.:
-#   python -m pip install torch==2.7.1 torchvision==0.22.1 --index-url https://download.pytorch.org/whl/cpu
+#   python -m pip install torch==2.13.0 torchvision==0.22.1 --index-url https://download.pytorch.org/whl/cpu
 #   python -m pip install -r requirements-api.txt --extra-index-url https://download.pytorch.org/whl/cpu
-torch==2.7.1
+torch==2.13.0
 torchvision==0.22.1
 numpy>=1.26,<3
 scikit-learn>=1.5,<2
